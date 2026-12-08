@@ -245,11 +245,21 @@ footer .legal a{color:inherit}
 .c-title{display:flex;align-items:center;gap:1rem}
 .c-logo{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
 .c-card .ph{aspect-ratio:4/5}
+.c-africa{margin-top:3rem;padding-top:2rem;border-top:1px solid var(--line)}
+.c-africa-logo{display:block;width:min(100%,380px);height:auto;margin:0 0 1rem}
+.c-africa>p{color:var(--muted);max-width:40em;margin:0 0 1.5rem}
+.c-africa .c-card .ph{aspect-ratio:1/1}
+.c-africa-grid{grid-template-columns:repeat(auto-fill,minmax(240px,360px))}
 .c-worn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;margin-top:2.5rem}
 .c-worn img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:18px}
 .c-worn p{grid-column:1/-1;color:var(--muted);max-width:40em}
 @media (max-width:560px){.c-worn{grid-template-columns:1fr}}
-.c-steps{margin-bottom:2.5rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.c-how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:clamp(1.5rem,4vw,3.5rem);align-items:start;margin-bottom:2.5rem}
+.c-how .c-steps{margin:0;grid-template-columns:minmax(0,1fr)}
+.c-video{margin:0;position:relative;border-radius:16px;overflow:hidden;background:var(--surface);aspect-ratio:9/16;width:100%}
+.c-video video{width:100%;height:100%;object-fit:cover;display:block}
+.c-video figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.6rem .8rem .6rem;background:linear-gradient(transparent,rgba(8,14,40,.78));color:#fff;font-size:.82rem;font-weight:500;pointer-events:none}
+@media (max-width:860px){.c-how{grid-template-columns:minmax(0,1fr)}.c-video{max-width:320px;margin:0 auto}}
 .t-h{font-size:1.4rem;margin:0 0 1rem}
 .t-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem}
 .t-item{display:flex;gap:.8rem;align-items:center;margin:0;padding:.6rem;border:1px solid var(--line);border-radius:14px;background:var(--surface)}
@@ -287,7 +297,7 @@ footer .legal a{color:inherit}
       <div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-pesci">Pescetti <span aria-hidden="true">▾</span></button>
         <div class="dd-menu" id="dd-pesci" hidden><a href="#orecchini">Gli orecchini</a><a href="#laboratorio">Come nascono i pescetti</a><a href="#materiali">Materiali dei pescetti</a></div></div>
       <div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-ciocc">Cioccoline <span aria-hidden="true">▾</span></button>
-        <div class="dd-menu" id="dd-ciocc" hidden><a href="#cioccoline">Le cioccoline</a><a href="#cioccoline-come">Come nascono le cioccoline</a></div></div>
+        <div class="dd-menu" id="dd-ciocc" hidden><a href="#cioccoline">Le cioccoline</a><a href="#mama-africa">Mama Africa</a><a href="#cioccoline-come">Come nascono le cioccoline</a></div></div>
       <a href="#spedizioni">Spedizioni</a>
     </nav>
     <button class="cart-btn" data-action="open-cart" aria-label="Apri il carrello"><svg class="fish" style="width:1.4em"><use href="#fish"/></svg><span class="cl">Carrello</span> <b id="count">0</b></button>
@@ -396,6 +406,11 @@ footer .legal a{color:inherit}
       <h3 class="c-sub">Scegli il tessuto del tuo set</h3>
       <div class="grid" id="c-grid"></div>
       <p class="note" style="margin-top:1rem;text-align:center">Ogni tessuto qui sopra è un set di due cioccoline, una per mamma e una per figlia, a 10 € in totale. Per una cioccolina singola scrivici a <a href="mailto:cocciducori@gmail.com">cocciducori@gmail.com</a>.</p>
+      <div class="c-africa" id="mama-africa">
+        <img class="c-africa-logo" src="img/logo-mama-africa.png" alt="Mama Africa, cioccoline CocciDuCori" width="450" height="110" loading="lazy">
+        <p>La linea <strong>Mama Africa</strong> usa tessuti wax africani dai colori vivaci. Anche qui la formula è il set mamma e figlia: due cioccoline, una grande e una piccola, nella stessa bustina a 10 € in totale (IVA inclusa).</p>
+        <div class="grid c-africa-grid" id="c-africa-grid"></div>
+      </div>
       <div class="set set-one">
         <form class="set-form" id="set-form">
           <fieldset class="pick" data-g="set"><legend>Altri tessuti disponibili per il set.</legend><p class="note" style="margin:0 0 .8rem">Se non trovi il tessuto che cerchi tra i prodotti qui sopra, scegli tra queste altre disponibilità.</p><div class="pick-grid">
@@ -424,12 +439,15 @@ footer .legal a{color:inherit}
   <section id="cioccoline-come">
     <div class="wrap">
       <div class="sec-head"><h2>Come nascono le cioccoline</h2><p>Tessuti scelti uno a uno, tagliati e cuciti per diventare un elastico morbido per capelli.</p></div>
+      <div class="c-how">
       <ol class="steps c-steps">
         <li><div><h3>Scelta del tessuto</h3><p>Fiori, pois, vichy, stelle e leopardato: ogni cioccolina nasce da una stampa scelta con cura, facendo attenzione a riutilizzo di tessuti e scampoli in un'ottica di sostenibilità e green.</p></div></li>
         <li><div><h3>Taglio e cucitura</h3><p>Il tessuto viene tagliato e cucito a forma di anello morbido e arricciato.</p></div></li>
         <li><div><h3>Elastico</h3><p>Dentro l'anello passa l'elastico che tiene i capelli senza stringere.</p></div></li>
         <li><div><h3>Bollino e bustina</h3><p>Ogni cioccolina riceve il suo bollino "Handmade with Love" e una bustina trasparente.</p></div></li>
       </ol>
+        <figure class="c-video"><video id="ciocvideo" src="img/cioccoline-laboratorio.mp4" poster="img/cioccoline-laboratorio-poster.jpg" muted loop playsinline preload="metadata" aria-label="Video del laboratorio delle cioccoline: il banco di lavoro con tessuti, forbici e macchina da cucire"></video><figcaption>Il laboratorio delle cioccoline</figcaption></figure>
+      </div>
       <h3 class="t-h">I tessuti</h3>
       <div class="t-grid">
           <figure class="t-item"><img loading="lazy" src="img/t-rametti-rosa.jpg" alt="Tessuto Fiori rosa su beige: fiorellini rosa con foglie su fondo beige" width="120" height="120"><figcaption><strong>Fiori rosa su beige</strong><span>Fiorellini rosa con foglie su fondo beige</span></figcaption></figure>
@@ -610,6 +628,7 @@ const CIOC = [
   {id:"c-011", code:"011", nome:"Giardino scuro", sub:"Blu scuro con fiori gialli, corallo e turchesi", prezzo:CIOC_PRICE, img:"img/c-011.jpg", tipo:"Cioccolina"},
   {id:"c-012", code:"012", nome:"Foglie su blu", sub:"Blu polvere con foglie e fiori chiari", prezzo:CIOC_PRICE, img:"img/c-012.jpg", tipo:"Cioccolina"},
   {id:"c-013", code:"013", nome:"Rametti notturni", sub:"Fondo viola scuro con disegni ocra e crema", prezzo:CIOC_PRICE, img:"img/c-013.jpg", tipo:"Cioccolina"},
+  {id:"c-africa", code:"africa", africa:true, nome:"Mama Africa", sub:"Tessuto wax africano: verde smeraldo e fucsia con decori gialli e blu", prezzo:CIOC_PRICE, img:"img/c-africa.jpg", tipo:"Cioccolina"},
   {id:"c-fiori", code:"fiori", nome:"Fiori rosa", sub:"Fondo rosa pieno di fiorellini bianchi e rossi", prezzo:CIOC_PRICE, img:"img/c-fiori.jpg", tipo:"Cioccolina"}
 ];
 
@@ -639,7 +658,7 @@ function toast(msg){ const t=$("#toast"); t.textContent=msg; t.classList.add("on
 /* ---------- Cioccoline ---------- */
 function renderCioc(){
   const g=$("#c-grid"); if(!g) return;
-  g.innerHTML = CIOC.map(p=>{
+  const card = p=>{
     const inCart=cart.includes(p.id);
     return `<article class="card c-card">
       <div class="ph"><img loading="lazy" src="${p.img}" alt="Cioccolina ${p.nome}: ${p.sub.toLowerCase()}"></div>
@@ -647,7 +666,9 @@ function renderCioc(){
       <div class="row"><span class="price">${eur(p.prezzo)} <small>il set</small></span>
       <button class="btn sm ${inCart?"in-cart":""}" data-action="add" data-id="${p.id}" ${inCart?"disabled":""}>${inCart?"Nel carrello":"Aggiungi"}</button></div></div>
     </article>`;
-  }).join("");
+  };
+  g.innerHTML = CIOC.filter(p=>!p.africa).map(card).join("");
+  const ga=$("#c-africa-grid"); if(ga) ga.innerHTML = CIOC.filter(p=>p.africa).map(card).join("");
 }
 
 /* ---------- Catalogo ---------- */
@@ -937,6 +958,16 @@ $("#pay-p").textContent = `${CONFIG.payments.join(" o ")}. Dopo l'ordine ti most
   const v=$("#labvideo"); if(!v) return;
   if(matchMedia("(prefers-reduced-motion: reduce)").matches){ v.controls=true; return; }
   const p=v.play(); if(p&&p.catch) p.catch(()=>{ v.controls=true; });
+})();
+
+/* ---------- Video del laboratorio delle cioccoline ---------- */
+(function(){
+  const v=$("#ciocvideo"); if(!v) return;
+  if(matchMedia("(prefers-reduced-motion: reduce)").matches){ v.controls=true; return; }
+  const go=()=>{ const p=v.play(); if(p&&p.catch) p.catch(()=>{ v.controls=true; }); };
+  if("IntersectionObserver" in window){
+    new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting) go(); else v.pause(); }),{threshold:.35}).observe(v);
+  } else go();
 })();
 
 renderChips(); renderGrid(); renderCioc(); updateCount(); renderDrawer();
