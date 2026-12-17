@@ -177,6 +177,11 @@ section{padding-block:clamp(2.5rem,6vw,5rem)}
 .mat p{color:var(--muted);font-size:.96rem}
 
 /* spedizioni */
+.custom{padding:clamp(2.5rem,6vw,4rem) 0}
+.custom .box{background:var(--surface);border-radius:20px;padding:clamp(1.8rem,4vw,2.8rem) 1.5rem;text-align:center}
+.custom h2{margin:0 0 .6rem}
+.custom p{max-width:36em;margin:0 auto 1.4rem;color:var(--muted)}
+.custom .btn{text-transform:uppercase;letter-spacing:.03em;text-align:center;padding-top:.6rem;padding-bottom:.6rem}
 .ship{background:var(--ink);color:var(--bg)}
 .ship .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:2rem}
 .ship h2{grid-column:1/-1;font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:800}
@@ -298,6 +303,7 @@ footer .legal a{color:inherit}
         <div class="dd-menu" id="dd-pesci" hidden><a href="#orecchini">Gli orecchini</a><a href="#laboratorio">Come nascono i pescetti</a><a href="#materiali">Materiali dei pescetti</a></div></div>
       <div class="dd"><button class="dd-btn" aria-expanded="false" aria-controls="dd-ciocc">Cioccoline <span aria-hidden="true">▾</span></button>
         <div class="dd-menu" id="dd-ciocc" hidden><a href="#cioccoline">Le cioccoline</a><a href="#mama-africa">Mama Africa</a><a href="#cioccoline-come">Come nascono le cioccoline</a></div></div>
+      <a href="#personalizzati">Personalizzati</a>
       <a href="#spedizioni">Spedizioni</a>
     </nav>
     <button class="cart-btn" data-action="open-cart" aria-label="Apri il carrello"><svg class="fish" style="width:1.4em"><use href="#fish"/></svg><span class="cl">Carrello</span> <b id="count">0</b></button>
@@ -414,18 +420,12 @@ footer .legal a{color:inherit}
       <div class="set set-one">
         <form class="set-form" id="set-form">
           <fieldset class="pick" data-g="set"><legend>Altri tessuti disponibili per il set.</legend><p class="note" style="margin:0 0 .8rem">Se non trovi il tessuto che cerchi tra i prodotti qui sopra, scegli tra queste altre disponibilità.</p><div class="pick-grid">
-            <label class="pk"><input type="radio" name="tessuto" value="Fiori rosa su beige" required><img loading="lazy" src="img/t-rametti-rosa.jpg" alt="" width="64" height="64"><span>Fiori rosa su beige</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Vichy marrone" required><img loading="lazy" src="img/t-vichy-marrone.jpg" alt="" width="64" height="64"><span>Vichy marrone</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Pois su sabbia" required><img loading="lazy" src="img/t-pois-sabbia.jpg" alt="" width="64" height="64"><span>Pois su sabbia</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Fiorellini verdi su crema" required><img loading="lazy" src="img/t-fiorellini-verdi.jpg" alt="" width="64" height="64"><span>Fiorellini verdi su crema</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Stelle su marrone" required><img loading="lazy" src="img/t-stelle-marrone.jpg" alt="" width="64" height="64"><span>Stelle su marrone</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Fiori di campo viola" required><img loading="lazy" src="img/t-fiori-viola.jpg" alt="" width="64" height="64"><span>Fiori di campo viola</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Leopardato bruno" required><img loading="lazy" src="img/t-leopardato-bruno.jpg" alt="" width="64" height="64"><span>Leopardato bruno</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Leopardato rosa" required><img loading="lazy" src="img/t-leopardato-rosa.jpg" alt="" width="64" height="64"><span>Leopardato rosa</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Leopardato crema" required><img loading="lazy" src="img/t-leopardato-crema.jpg" alt="" width="64" height="64"><span>Leopardato crema</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Leopardato grigio" required><img loading="lazy" src="img/t-leopardato-grigio.jpg" alt="" width="64" height="64"><span>Leopardato grigio</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Leopardato rosso" required><img loading="lazy" src="img/t-leopardato-rosso.jpg" alt="" width="64" height="64"><span>Leopardato rosso</span></label>
-            <label class="pk"><input type="radio" name="tessuto" value="Leopardato beige" required><img loading="lazy" src="img/t-leopardato-beige.jpg" alt="" width="64" height="64"><span>Leopardato beige</span></label>
+            <label class="pk"><input type="radio" name="tessuto" value="Uccellino e fiori su verde" required><img loading="lazy" src="img/t-verde-uccellino.jpg" alt="" width="64" height="64"><span>Uccellino e fiori su verde</span></label>
+            <label class="pk"><input type="radio" name="tessuto" value="Vichy verde" required><img loading="lazy" src="img/t-verde-vichy.jpg" alt="" width="64" height="64"><span>Vichy verde</span></label>
+            <label class="pk"><input type="radio" name="tessuto" value="Fiorellini bianchi su verde acqua" required><img loading="lazy" src="img/t-verde-fiorellini.jpg" alt="" width="64" height="64"><span>Fiorellini bianchi su verde acqua</span></label>
+            <label class="pk"><input type="radio" name="tessuto" value="Fiori e bacche su verde salvia" required><img loading="lazy" src="img/t-verde-bacche.jpg" alt="" width="64" height="64"><span>Fiori e bacche su verde salvia</span></label>
+            <label class="pk"><input type="radio" name="tessuto" value="Fiori rosa su verde bosco" required><img loading="lazy" src="img/t-verde-bosco.jpg" alt="" width="64" height="64"><span>Fiori rosa su verde bosco</span></label>
+            <label class="pk"><input type="radio" name="tessuto" value="Rose su verde petrolio" required><img loading="lazy" src="img/t-verde-rose.jpg" alt="" width="64" height="64"><span>Rose su verde petrolio</span></label>
           </div></fieldset>
           <p class="note" id="set-sum" aria-live="polite">Scegli un tessuto.</p>
           <button class="btn" type="submit">Aggiungi il set al carrello · 10 €</button>
@@ -441,7 +441,7 @@ footer .legal a{color:inherit}
       <div class="sec-head"><h2>Come nascono le cioccoline</h2><p>Tessuti scelti uno a uno, tagliati e cuciti per diventare un elastico morbido per capelli.</p></div>
       <div class="c-how">
       <ol class="steps c-steps">
-        <li><div><h3>Scelta del tessuto</h3><p>Fiori, pois, vichy, stelle e leopardato: ogni cioccolina nasce da una stampa scelta con cura, facendo attenzione a riutilizzo di tessuti e scampoli in un'ottica di sostenibilità e green.</p></div></li>
+        <li><div><h3>Scelta del tessuto</h3><p>Fiori e vichy nei toni del verde, più i tessuti wax della linea Mama Africa: ogni cioccolina nasce da una stampa scelta con cura, facendo attenzione a riutilizzo di tessuti e scampoli in un'ottica di sostenibilità e green.</p></div></li>
         <li><div><h3>Taglio e cucitura</h3><p>Il tessuto viene tagliato e cucito a forma di anello morbido e arricciato.</p></div></li>
         <li><div><h3>Elastico</h3><p>Dentro l'anello passa l'elastico che tiene i capelli senza stringere.</p></div></li>
         <li><div><h3>Bollino e bustina</h3><p>Ogni cioccolina riceve il suo bollino "Handmade with Love" e una bustina trasparente.</p></div></li>
@@ -450,22 +450,26 @@ footer .legal a{color:inherit}
       </div>
       <h3 class="t-h">I tessuti</h3>
       <div class="t-grid">
-          <figure class="t-item"><img loading="lazy" src="img/t-rametti-rosa.jpg" alt="Tessuto Fiori rosa su beige: fiorellini rosa con foglie su fondo beige" width="120" height="120"><figcaption><strong>Fiori rosa su beige</strong><span>Fiorellini rosa con foglie su fondo beige</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-vichy-marrone.jpg" alt="Tessuto Vichy marrone: quadretti marrone e crema" width="120" height="120"><figcaption><strong>Vichy marrone</strong><span>Quadretti marrone e crema</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-pois-sabbia.jpg" alt="Tessuto Pois su sabbia: pois color crema su fondo sabbia" width="120" height="120"><figcaption><strong>Pois su sabbia</strong><span>Pois color crema su fondo sabbia</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-fiorellini-verdi.jpg" alt="Tessuto Fiorellini verdi su crema: fiorellini verdi su fondo crema" width="120" height="120"><figcaption><strong>Fiorellini verdi su crema</strong><span>Fiorellini verdi su fondo crema</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-stelle-marrone.jpg" alt="Tessuto Stelle su marrone: stelline bianche su fondo marrone" width="120" height="120"><figcaption><strong>Stelle su marrone</strong><span>Stelline bianche su fondo marrone</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-fiori-viola.jpg" alt="Tessuto Fiori di campo viola: fiori e foglie con tocchi viola su fondo chiaro" width="120" height="120"><figcaption><strong>Fiori di campo viola</strong><span>Fiori e foglie con tocchi viola su fondo chiaro</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-leopardato-bruno.jpg" alt="Tessuto Leopardato bruno: macchie scure su fondo beige" width="120" height="120"><figcaption><strong>Leopardato bruno</strong><span>Macchie scure su fondo beige</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-leopardato-rosa.jpg" alt="Tessuto Leopardato rosa: macchie rosa e bordeaux su fondo chiaro" width="120" height="120"><figcaption><strong>Leopardato rosa</strong><span>Macchie rosa e bordeaux su fondo chiaro</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-leopardato-crema.jpg" alt="Tessuto Leopardato crema: macchie color cammello e nero su fondo crema" width="120" height="120"><figcaption><strong>Leopardato crema</strong><span>Macchie color cammello e nero su fondo crema</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-leopardato-grigio.jpg" alt="Tessuto Leopardato grigio: macchie grigie e nere su fondo bianco" width="120" height="120"><figcaption><strong>Leopardato grigio</strong><span>Macchie grigie e nere su fondo bianco</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-leopardato-rosso.jpg" alt="Tessuto Leopardato rosso: macchie rosse e nere su fondo bianco" width="120" height="120"><figcaption><strong>Leopardato rosso</strong><span>Macchie rosse e nere su fondo bianco</span></figcaption></figure>
-          <figure class="t-item"><img loading="lazy" src="img/t-leopardato-beige.jpg" alt="Tessuto Leopardato beige: macchie color caffè su fondo beige" width="120" height="120"><figcaption><strong>Leopardato beige</strong><span>Macchie color caffè su fondo beige</span></figcaption></figure>
+          <figure class="t-item"><img loading="lazy" src="img/t-verde-uccellino.jpg" alt="Tessuto Uccellino e fiori su verde: uccellino azzurro e fiorellini su fondo verde scuro" width="120" height="120"><figcaption><strong>Uccellino e fiori su verde</strong><span>Uccellino azzurro e fiorellini su fondo verde scuro</span></figcaption></figure>
+          <figure class="t-item"><img loading="lazy" src="img/t-verde-vichy.jpg" alt="Tessuto Vichy verde: quadretti verde salvia e bianchi" width="120" height="120"><figcaption><strong>Vichy verde</strong><span>Quadretti verde salvia e bianchi</span></figcaption></figure>
+          <figure class="t-item"><img loading="lazy" src="img/t-verde-fiorellini.jpg" alt="Tessuto Fiorellini bianchi su verde acqua: fiorellini bianchi e bordeaux su fondo verde acqua" width="120" height="120"><figcaption><strong>Fiorellini bianchi su verde acqua</strong><span>Fiorellini bianchi e bordeaux su fondo verde acqua</span></figcaption></figure>
+          <figure class="t-item"><img loading="lazy" src="img/t-verde-bacche.jpg" alt="Tessuto Fiori e bacche su verde salvia: fiori bianchi, rosa e acqua con bacche dorate su verde salvia" width="120" height="120"><figcaption><strong>Fiori e bacche su verde salvia</strong><span>Fiori bianchi, rosa e acqua con bacche dorate su verde salvia</span></figcaption></figure>
+          <figure class="t-item"><img loading="lazy" src="img/t-verde-bosco.jpg" alt="Tessuto Fiori rosa su verde bosco: fiorellini rosa e foglie bianche su verde bosco" width="120" height="120"><figcaption><strong>Fiori rosa su verde bosco</strong><span>Fiorellini rosa e foglie bianche su verde bosco</span></figcaption></figure>
+          <figure class="t-item"><img loading="lazy" src="img/t-verde-rose.jpg" alt="Tessuto Rose su verde petrolio: rose rosa e gialle su fondo verde petrolio" width="120" height="120"><figcaption><strong>Rose su verde petrolio</strong><span>Rose rosa e gialle su fondo verde petrolio</span></figcaption></figure>
       </div>
     </div>
   </section>
 
+
+  <section class="custom" id="personalizzati">
+    <div class="wrap">
+      <div class="box">
+        <h2>Cerchi qualcosa di diverso?</h2>
+        <p>Un colore, un tessuto o un pensiero su misura: raccontaci la tua idea e vediamo insieme cosa si può fare.</p>
+        <a class="btn" href="mailto:cocciducori@gmail.com?subject=Prodotti%20personalizzati&amp;body=Ciao%2C%20vorrei%20un%20prodotto%20personalizzato%3A%20">SCRIVICI PER PRODOTTI PERSONALIZZATI</a>
+      </div>
+    </div>
+  </section>
 
   <section class="ship" id="spedizioni">
     <div class="wrap">
@@ -518,14 +522,10 @@ const CONFIG = {
 
 /* ---------- Catalogo: un oggetto per ogni paio ---------- */
 const PRODUCTS = [
-  {id:"marinaio", nome:"Marinaio", sub:"Bianco con righe blu cobalto", prezzo:12, img:"img/mare-righe.jpg", cat:["blu"],
-   desc:"Un pesce bianco attraversato da righe blu intenso. Semplice, pulito, di quelli che stanno bene con tutto."},
   {id:"sardina-blu", nome:"Sardina blu", sub:"Blu cobalto con righe bianche", prezzo:12, img:"img/indossato.jpg", cat:["blu"],
    desc:"Blu profondo e righe bianche pennellate a mano. Nella foto lo vedi indossato."},
   {id:"notte-oro", nome:"Notte d'oro", sub:"Cerchi blu bordati d'oro", prezzo:12, img:"img/notte-oro.jpg", cat:["blu","oro"],
    desc:"Corpo bianco lucido con grandi macchie blu notte bordate da una pennellata dorata."},
-  {id:"blu-oro", nome:"Blu e oro", sub:"Blu cobalto con righe dorate", prezzo:12, img:"img/blu-oro.jpg", cat:["blu","oro"],
-   desc:"Un pesce blu con la testa bianca e righe e pinne color oro. Il più elegante del banco."},
   {id:"arlecchino", nome:"Arlecchino", sub:"Lilla, giallo, azzurro e coda rossa", prezzo:12, img:"img/arlecchino.jpg", cat:["colorati"],
    desc:"Testa lilla, fianchi gialli e azzurri con trattini blu, coda rossa con pennellate bianche. Tanto colore in pochi centimetri."},
   {id:"laguna", nome:"Laguna", sub:"Turchese, coda rossa, occhio bianco", prezzo:12, img:"img/laguna.jpg", cat:["colorati"],
@@ -551,7 +551,6 @@ const PRODUCTS = [
   {"id": "p15", "nome": "Spiaggia dorata", "sub": "Bianco con glitter oro", "prezzo": 12, "img": "img/p15.jpg", "cat": ["oro"]},
   {"id": "p16", "nome": "Conchiglia blu", "sub": "Bianco con spirali blu", "prezzo": 12, "img": "img/p16.jpg", "cat": ["blu"]},
   {"id": "p17", "nome": "Cuori d'oro", "sub": "Grigio scuro con cuori dorati", "prezzo": 12, "img": "img/p17.jpg", "cat": ["oro"]},
-  {"id": "p18", "nome": "Mosaico blu", "sub": "Bianco con macchie blu e bordo dorato", "prezzo": 12, "img": "img/p18.jpg", "cat": ["blu", "oro"]},
   {"id": "p19", "nome": "Occhi blu", "sub": "Bianco con testa gialla e occhio blu", "prezzo": 12, "img": "img/p19.jpg", "cat": ["colorati"]},
   {"id": "p20", "nome": "Mare profondo", "sub": "Petrolio con bordo dorato", "prezzo": 12, "img": "img/p20.jpg", "cat": ["verde", "oro"]},
   {"id": "p21", "nome": "Aranciata", "sub": "Arancio con bordo dorato", "prezzo": 12, "img": "img/p21.jpg", "cat": ["colorati"]},
@@ -567,7 +566,6 @@ const PRODUCTS = [
   {"id": "p31", "nome": "Rosa quarzo", "sub": "Rosa con coda dorata", "prezzo": 12, "img": "img/p31.jpg", "cat": ["pastello", "oro"]},
   {"id": "p32", "nome": "Foresta", "sub": "Verde menta con coda blu", "prezzo": 12, "img": "img/p32.jpg", "cat": ["verde"]},
   {"id": "p33", "nome": "Cappuccino", "sub": "Righe beige e rosa", "prezzo": 12, "img": "img/p33.jpg", "cat": ["pastello"]},
-  {"id": "p34", "nome": "Marinaio", "sub": "Bianco con righe blu, testa e coda rosse", "prezzo": 12, "img": "img/p34.jpg", "cat": ["blu", "colorati"]},
   {"id": "p35", "nome": "Notte con coda d'oro", "sub": "Blu grigio con coda dorata", "prezzo": 12, "img": "img/p35.jpg", "cat": ["blu", "oro"]},
   {"id": "p36", "nome": "Occhio rosa", "sub": "Rosa con occhio bianco", "prezzo": 12, "img": "img/p36.jpg", "cat": ["pastello"]},
   {"id": "p37", "nome": "Acquamarina", "sub": "Turchese con coda rossa e cuoricino", "prezzo": 12, "img": "img/p37.jpg", "cat": ["colorati"]},
@@ -628,7 +626,9 @@ const CIOC = [
   {id:"c-011", code:"011", nome:"Giardino scuro", sub:"Blu scuro con fiori gialli, corallo e turchesi", prezzo:CIOC_PRICE, img:"img/c-011.jpg", tipo:"Cioccolina"},
   {id:"c-012", code:"012", nome:"Foglie su blu", sub:"Blu polvere con foglie e fiori chiari", prezzo:CIOC_PRICE, img:"img/c-012.jpg", tipo:"Cioccolina"},
   {id:"c-013", code:"013", nome:"Rametti notturni", sub:"Fondo viola scuro con disegni ocra e crema", prezzo:CIOC_PRICE, img:"img/c-013.jpg", tipo:"Cioccolina"},
-  {id:"c-africa", code:"africa", africa:true, nome:"Mama Africa", sub:"Tessuto wax africano: verde smeraldo e fucsia con decori gialli e blu", prezzo:CIOC_PRICE, img:"img/c-africa.jpg", tipo:"Cioccolina"},
+  {id:"c-africa", code:"africa", africa:true, nome:"Verde e fucsia", sub:"Tessuto wax africano: verde smeraldo e fucsia con decori gialli e blu", prezzo:CIOC_PRICE, img:"img/c-africa.jpg", tipo:"Cioccolina"},
+  {id:"c-africa-2", code:"africa-2", africa:true, nome:"Fucsia e verde", sub:"Tessuto wax africano: fucsia e verde con decori gialli e blu", prezzo:CIOC_PRICE, img:"img/c-africa-2.jpg", tipo:"Cioccolina"},
+  {id:"c-africa-3", code:"africa-3", africa:true, nome:"Arancio e azzurro", sub:"Tessuto wax africano: arancio, azzurro, rosso e nero con disegni geometrici", prezzo:CIOC_PRICE, img:"img/c-africa-3.jpg", tipo:"Cioccolina"},
   {id:"c-fiori", code:"fiori", nome:"Fiori rosa", sub:"Fondo rosa pieno di fiorellini bianchi e rossi", prezzo:CIOC_PRICE, img:"img/c-fiori.jpg", tipo:"Cioccolina"}
 ];
 
